@@ -10,8 +10,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-listings = json.loads((ROOT / "data" / "listings_enriched.json").read_text())
-stores = json.loads((ROOT / "data" / "darkstores.json").read_text())
+suffix = "_jaipur" if "--city=jaipur" in sys.argv else ""
+listings = json.loads((ROOT / "data" / f"listings_enriched{suffix}.json").read_text())
+stores = json.loads((ROOT / "data" / f"darkstores{suffix}.json").read_text())
 
 PLATFORMS = {"blinkit": "Blinkit", "zepto": "Zepto", "swiggy_instamart": "Instamart"}
 LIKELY_KM = 3.0      # inside a typical delivery radius
@@ -45,9 +46,9 @@ for l in listings:
     l["delivery"] = res
     l["deliveryScore"] = sum({"likely": 2, "borderline": 1}.get(v["status"], 0) for v in res.values())
 
-(ROOT / "data" / "listings_enriched.json").write_text(json.dumps(listings, ensure_ascii=False, indent=1))
+(ROOT / "data" / f"listings_enriched{suffix}.json").write_text(json.dumps(listings, ensure_ascii=False, indent=1))
 from collections import Counter
 for key in PLATFORMS:
-    print(key, Counter(l["delivery"][key]["status"] for l in listings), file=sys.stderr)
+    print(key, Counter(l["delivery"][key]["status"] for l in listings if key in l["delivery"]), file=sys.stderr)
 print("no app likely:", sum(1 for l in listings if not any(v["status"] == "likely" for v in l["delivery"].values())),
       file=sys.stderr)

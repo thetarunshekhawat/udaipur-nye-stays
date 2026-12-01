@@ -1,0 +1,2252 @@
+[
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Anand Nagar",
+  "area": "Anand Nagar",
+  "lng": 75.734,
+  "lat": 26.919,
+  "props": {
+   "slug": "blinkit-jaipur-anand-nagar-anurag-mathur",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Anand Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Anand Nagar",
+   "areaKey": "jaipur-anand-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-MYE3PQZ4",
+   "landmark": "Anurag Mathur",
+   "exact": true,
+   "cell": [
+    23277,
+    13838
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Bais Godam",
+  "area": "Bais Godam",
+  "lng": 75.79,
+  "lat": 26.899,
+  "props": {
+   "slug": "blinkit-jaipur-bais-godam-laxmi-dharam-kanta",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Bais Godam",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Bais Godam",
+   "areaKey": "jaipur-bais-godam",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-XM9HN2ZX",
+   "landmark": "Laxmi Dharam Kanta",
+   "exact": true,
+   "cell": [
+    23282,
+    13840
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Brijlalpura",
+  "area": "Brijlalpura",
+  "lng": 75.745,
+  "lat": 26.891,
+  "props": {
+   "slug": "blinkit-jaipur-brijlalpura-ajab-shahar",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Brijlalpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Brijlalpura",
+   "areaKey": "jaipur-brijlalpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-EY3DQEYP",
+   "landmark": "Ajab Shahar",
+   "exact": true,
+   "cell": [
+    23278,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Dholai",
+  "area": "Dholai",
+  "lng": 75.745,
+  "lat": 26.835,
+  "props": {
+   "slug": "blinkit-jaipur-dholai-tana-bana-restaurant",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Dholai",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Dholai",
+   "areaKey": "jaipur-dholai",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-G8S67ZN8",
+   "landmark": "Tana Bana Restaurant",
+   "exact": true,
+   "cell": [
+    23278,
+    13846
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Ghati Karolan",
+  "area": "Ghati Karolan",
+  "lng": 75.869,
+  "lat": 26.849,
+  "props": {
+   "slug": "blinkit-jaipur-ghati-karolan-mahima-bellevista",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Ghati Karolan",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Ghati Karolan",
+   "areaKey": "jaipur-ghati-karolan",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-8NKR4BZR",
+   "landmark": "Mahima Bellevista",
+   "exact": true,
+   "cell": [
+    23289,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Gokulpura",
+  "area": "Gokulpura",
+  "lng": 75.709,
+  "lat": 26.95,
+  "props": {
+   "slug": "blinkit-jaipur-gokulpura-blinkit-store",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Gokulpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Gokulpura",
+   "areaKey": "jaipur-gokulpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-XRPSG16P",
+   "landmark": "Blinkit Store",
+   "exact": true,
+   "cell": [
+    23275,
+    13835
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Gopal Pura Mode",
+  "area": "Gopal Pura Mode",
+  "lng": 75.789,
+  "lat": 26.866,
+  "props": {
+   "slug": "blinkit-jaipur-gopal-pura-mode-dreamsoft4u-pvt-ltd",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Gopal Pura Mode",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Gopal Pura Mode",
+   "areaKey": "jaipur-gopal-pura-mode",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-4RTSNEGQ",
+   "landmark": "Dreamsoft4u Pvt. Ltd",
+   "exact": true,
+   "cell": [
+    23282,
+    13843
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Gopal Pura Mode",
+  "area": "Gopal Pura Mode",
+  "lng": 75.781,
+  "lat": 26.88,
+  "props": {
+   "slug": "blinkit-jaipur-gopal-pura-mode-tulsi-girls-pg",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Gopal Pura Mode",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Gopal Pura Mode",
+   "areaKey": "jaipur-gopal-pura-mode",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-5HC2GHRX",
+   "landmark": "Tulsi Girls' P.G",
+   "exact": true,
+   "cell": [
+    23281,
+    13842
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Govindpuri",
+  "area": "Govindpuri",
+  "lng": 75.764,
+  "lat": 26.888,
+  "props": {
+   "slug": "blinkit-jaipur-govindpuri-krc-health-club",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Govindpuri",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Govindpuri",
+   "areaKey": "jaipur-govindpuri",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-R1KX0NRH",
+   "landmark": "KRC Health Club",
+   "exact": true,
+   "cell": [
+    23280,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Gunrock Enclave",
+  "area": "Gunrock Enclave",
+  "lng": 75.893,
+  "lat": 26.888,
+  "props": {
+   "slug": "blinkit-jaipur-gunrock-enclave-lakshmi-narayan-ji",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Gunrock Enclave",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Gunrock Enclave",
+   "areaKey": "jaipur-gunrock-enclave",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-3CTFTH9F",
+   "landmark": "Lakshmi Narayan Ji Temple",
+   "exact": true,
+   "cell": [
+    23291,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Hathoj",
+  "area": "Hathoj",
+  "lng": 75.668,
+  "lat": 26.956,
+  "props": {
+   "slug": "blinkit-jaipur-hathoj-saket-vihar-coloy",
+   "platform": "blinkit",
+   "name": "Blinkit - Hathoj",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Hathoj",
+   "areaKey": "jaipur-hathoj",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-61AMV882",
+   "landmark": "Saket Vihar Coloy",
+   "exact": true,
+   "cell": [
+    23271,
+    13834
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Hathroi",
+  "area": "Hathroi",
+  "lng": 75.785,
+  "lat": 26.911,
+  "props": {
+   "slug": "blinkit-jaipur-hathroi-jagriti-creations",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Hathroi",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Hathroi",
+   "areaKey": "jaipur-hathroi",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-A6QPJRKZ",
+   "landmark": "Jagriti Creations",
+   "exact": true,
+   "cell": [
+    23282,
+    13839
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jagatpura",
+  "area": "Jagatpura",
+  "lng": 75.853,
+  "lat": 26.827,
+  "props": {
+   "slug": "blinkit-jaipur-jagatpura-d",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jagatpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jagatpura",
+   "areaKey": "jaipur-jagatpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-6VDNVC1S",
+   "landmark": "D-108",
+   "exact": true,
+   "cell": [
+    23288,
+    13847
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jagatpura",
+  "area": "Jagatpura",
+  "lng": 75.837,
+  "lat": 26.816,
+  "props": {
+   "slug": "blinkit-jaipur-jagatpura-shri-ambe-health",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jagatpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jagatpura",
+   "areaKey": "jaipur-jagatpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-VMCJ2YDE",
+   "landmark": "Shri Ambe Health Clinic & Diabetes Care Center",
+   "exact": true,
+   "cell": [
+    23286,
+    13848
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jagatpura",
+  "area": "Jagatpura",
+  "lng": 75.862,
+  "lat": 26.809,
+  "props": {
+   "slug": "blinkit-jaipur-jagatpura-state-bank-of",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jagatpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jagatpura",
+   "areaKey": "jaipur-jagatpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-G8HM549W",
+   "landmark": "State Bank Of India",
+   "exact": true,
+   "cell": [
+    23289,
+    13849
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Jaipur",
+  "area": "Jaipur",
+  "lng": 75.776,
+  "lat": 26.882,
+  "props": {
+   "slug": "blinkit-jaipur-jaipur",
+   "platform": "blinkit",
+   "name": "Blinkit - Jaipur",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-KN3VZ5PC",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23281,
+    13842
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jaipur",
+  "area": "Jaipur",
+  "lng": 75.825,
+  "lat": 26.905,
+  "props": {
+   "slug": "blinkit-jaipur-jaipur-deepak-marg",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jaipur",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-Q0GM3DZR",
+   "landmark": "Deepak Marg",
+   "exact": true,
+   "cell": [
+    23285,
+    13839
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jaipur",
+  "area": "Jaipur",
+  "lng": 75.802,
+  "lat": 26.851,
+  "props": {
+   "slug": "blinkit-jaipur-jaipur-sector",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jaipur",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-4E59ERPQ",
+   "landmark": "8/225",
+   "exact": true,
+   "cell": [
+    23283,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jaisinghpura",
+  "area": "Jaisinghpura",
+  "lng": 75.703,
+  "lat": 26.84,
+  "props": {
+   "slug": "blinkit-jaipur-jaisinghpura-bansuri-cafe-restaurant",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jaisinghpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaisinghpura",
+   "areaKey": "jaipur-jaisinghpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-8TD4KF6J",
+   "landmark": "Bansuri Cafe & Restaurant",
+   "exact": true,
+   "cell": [
+    23274,
+    13846
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Jaitpura",
+  "area": "Jaitpura",
+  "lng": 75.72,
+  "lat": 27.16,
+  "props": {
+   "slug": "blinkit-jaipur-jaitpura-phed-office-chomu",
+   "platform": "blinkit",
+   "name": "Blinkit - Jaitpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaitpura",
+   "areaKey": "jaipur-jaitpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-C2VAQCSM",
+   "landmark": "P.H.E.D Office Chomu",
+   "exact": true,
+   "cell": [
+    23276,
+    13813
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jamna Puri",
+  "area": "Jamna Puri",
+  "lng": 75.752,
+  "lat": 26.985,
+  "props": {
+   "slug": "blinkit-jaipur-jamna-puri-vt-industries",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jamna Puri",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jamna Puri",
+   "areaKey": "jaipur-jamna-puri",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-V5YKB0A0",
+   "landmark": "VT Industries",
+   "exact": true,
+   "cell": [
+    23279,
+    13831
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Jawahar Nagar",
+  "area": "Jawahar Nagar",
+  "lng": 75.845,
+  "lat": 26.895,
+  "props": {
+   "slug": "blinkit-jaipur-jawahar-nagar-h-no",
+   "platform": "blinkit",
+   "name": "Blinkit - Jawahar Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jawahar Nagar",
+   "areaKey": "jaipur-jawahar-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-B9W1CPKE",
+   "landmark": "H No 4/627",
+   "exact": true,
+   "cell": [
+    23287,
+    13840
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Jhotwara",
+  "area": "Jhotwara",
+  "lng": 75.743,
+  "lat": 26.947,
+  "props": {
+   "slug": "blinkit-jaipur-jhotwara-anand-child-clinic",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Jhotwara",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jhotwara",
+   "areaKey": "jaipur-jhotwara",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-GX4TV9KT",
+   "landmark": "Anand Child Clinic & Dental Care",
+   "exact": true,
+   "cell": [
+    23278,
+    13835
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Kanakpura",
+  "area": "Kanakpura",
+  "lng": 75.688,
+  "lat": 26.924,
+  "props": {
+   "slug": "blinkit-jaipur-kanakpura-masoor-palace",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Kanakpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Kanakpura",
+   "areaKey": "jaipur-kanakpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-FZBKENP2",
+   "landmark": "Masoor Palace",
+   "exact": true,
+   "cell": [
+    23273,
+    13837
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Lalarpura",
+  "area": "Lalarpura",
+  "lng": 75.712,
+  "lat": 26.904,
+  "props": {
+   "slug": "blinkit-jaipur-lalarpura-kbc-gold",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Lalarpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Lalarpura",
+   "areaKey": "jaipur-lalarpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-SQA40TZP",
+   "landmark": "KBC Gold",
+   "exact": true,
+   "cell": [
+    23275,
+    13839
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Lalkothi",
+  "area": "Lalkothi",
+  "lng": 75.804,
+  "lat": 26.888,
+  "props": {
+   "slug": "blinkit-jaipur-lalkothi-saini-decoration-events",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Lalkothi",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Lalkothi",
+   "areaKey": "jaipur-lalkothi",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-71X36BC9",
+   "landmark": "Saini Decoration & Events",
+   "exact": true,
+   "cell": [
+    23283,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Malviya Nagar",
+  "area": "Malviya Nagar",
+  "lng": 75.813,
+  "lat": 26.836,
+  "props": {
+   "slug": "blinkit-jaipur-malviya-nagar-janjati-bhawan",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Malviya Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Malviya Nagar",
+   "areaKey": "jaipur-malviya-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-7E2337K~",
+   "landmark": "Janjati Bhawan Jaipur",
+   "exact": true,
+   "cell": [
+    23284,
+    13846
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Mansarovar",
+  "area": "Mansarovar",
+  "lng": 75.75,
+  "lat": 26.816,
+  "props": {
+   "slug": "blinkit-jaipur-mansarovar-lila-shah-exports",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Mansarovar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mansarovar",
+   "areaKey": "jaipur-mansarovar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-HT3XCVMY",
+   "landmark": "Lila Shah Exports - Vintage Wrap Sari Silk Skirt Garments Manufacturers Factory",
+   "exact": true,
+   "cell": [
+    23278,
+    13848
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Mansarovar",
+  "area": "Mansarovar",
+  "lng": 75.767,
+  "lat": 26.85,
+  "props": {
+   "slug": "blinkit-jaipur-mansarovar-m4-autoexperts",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Mansarovar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mansarovar",
+   "areaKey": "jaipur-mansarovar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-0NG1AW08",
+   "landmark": "M4 Autoexperts",
+   "exact": true,
+   "cell": [
+    23280,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Mansarovar",
+  "area": "Mansarovar",
+  "lng": 75.771,
+  "lat": 26.826,
+  "props": {
+   "slug": "blinkit-jaipur-mansarovar-seventh-element",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Mansarovar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mansarovar",
+   "areaKey": "jaipur-mansarovar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-F3R6BVMM",
+   "landmark": "Seventh Element",
+   "exact": true,
+   "cell": [
+    23280,
+    13847
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Milap Nagar",
+  "area": "Milap Nagar",
+  "lng": 75.801,
+  "lat": 26.861,
+  "props": {
+   "slug": "blinkit-jaipur-milap-nagar-swasthya-kalyan-blood",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Milap Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Milap Nagar",
+   "areaKey": "jaipur-milap-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-B39EHW7K",
+   "landmark": "Swasthya Kalyan Blood Bank & Thalassaemia Research Centre",
+   "exact": true,
+   "cell": [
+    23283,
+    13844
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Narayan Vihar",
+  "area": "Narayan Vihar",
+  "lng": 75.734,
+  "lat": 26.867,
+  "props": {
+   "slug": "blinkit-jaipur-narayan-vihar-feet-rd",
+   "platform": "blinkit",
+   "name": "Blinkit - Narayan Vihar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Narayan Vihar",
+   "areaKey": "jaipur-narayan-vihar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-CYGWJ04V",
+   "landmark": "80 Feet Rd",
+   "exact": true,
+   "cell": [
+    23277,
+    13843
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Patel Nagar",
+  "area": "Patel Nagar",
+  "lng": 75.658,
+  "lat": 26.838,
+  "props": {
+   "slug": "blinkit-jaipur-patel-nagar-hotel-polo-inn",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Patel Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Patel Nagar",
+   "areaKey": "jaipur-patel-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-HB3C2Q3H",
+   "landmark": "Hotel Polo Inn SEZ",
+   "exact": true,
+   "cell": [
+    23270,
+    13846
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Phase I",
+  "area": "Phase I",
+  "lng": 75.639,
+  "lat": 26.842,
+  "props": {
+   "slug": "blinkit-jaipur-phase-i-g1-food-paradise",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Phase I",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Phase I",
+   "areaKey": "jaipur-phase-i",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-5MDRTBRM",
+   "landmark": "G1 Food Paradise",
+   "exact": true,
+   "cell": [
+    23268,
+    13846
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Pratap Nagar",
+  "area": "Pratap Nagar",
+  "lng": 75.827,
+  "lat": 26.799,
+  "props": {
+   "slug": "blinkit-jaipur-pratap-nagar-kabir-chap-corner",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Pratap Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Pratap Nagar",
+   "areaKey": "jaipur-pratap-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-76H7BGTY",
+   "landmark": "Kabir Chap Corner",
+   "exact": true,
+   "cell": [
+    23285,
+    13850
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Ramnagar",
+  "area": "Ramnagar",
+  "lng": 75.765,
+  "lat": 26.89,
+  "props": {
+   "slug": "blinkit-jaipur-ramnagar-hem-marg",
+   "platform": "blinkit",
+   "name": "Blinkit - Ramnagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Ramnagar",
+   "areaKey": "jaipur-ramnagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-ZN4NKVEW",
+   "landmark": "Hem Marg",
+   "exact": true,
+   "cell": [
+    23280,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - RIICO Area",
+  "area": "RIICO Area",
+  "lng": 75.897,
+  "lat": 27.037,
+  "props": {
+   "slug": "blinkit-jaipur-riico-area-shri-ram-hostel",
+   "platform": "blinkit",
+   "name": "Blinkit Store - RIICO Area",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "RIICO Area",
+   "areaKey": "jaipur-riico-area",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-AF06CFMG",
+   "landmark": "Shri Ram Hostel",
+   "exact": true,
+   "cell": [
+    23292,
+    13826
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Sanganer",
+  "area": "Sanganer",
+  "lng": 75.823,
+  "lat": 26.752,
+  "props": {
+   "slug": "blinkit-jaipur-sanganer-vatika-rd",
+   "platform": "blinkit",
+   "name": "Blinkit - Sanganer",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Sanganer",
+   "areaKey": "jaipur-sanganer",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-4XF8CF2D",
+   "landmark": "Vatika Rd",
+   "exact": true,
+   "cell": [
+    23285,
+    13855
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Shankar Nagar",
+  "area": "Shankar Nagar",
+  "lng": 75.848,
+  "lat": 26.944,
+  "props": {
+   "slug": "blinkit-jaipur-shankar-nagar-dhruva-public-school",
+   "platform": "blinkit",
+   "name": "Blinkit - Shankar Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Shankar Nagar",
+   "areaKey": "jaipur-shankar-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-3Z8RBSNC",
+   "landmark": "Dhruva Public School (IV- Campus)",
+   "exact": true,
+   "cell": [
+    23287,
+    13835
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Shastri Nagar",
+  "area": "Shastri Nagar",
+  "lng": 75.804,
+  "lat": 26.936,
+  "props": {
+   "slug": "blinkit-jaipur-shastri-nagar-astra-the-shooters",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Shastri Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Shastri Nagar",
+   "areaKey": "jaipur-shastri-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-E30J4H8P",
+   "landmark": "Astra The Shooter's Hub (air Rifle & Pistol Shooting Range)",
+   "exact": true,
+   "cell": [
+    23283,
+    13836
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Sindhi Camp",
+  "area": "Sindhi Camp",
+  "lng": 75.803,
+  "lat": 26.923,
+  "props": {
+   "slug": "blinkit-jaipur-sindhi-camp-bikaner-raj-hans",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Sindhi Camp",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Sindhi Camp",
+   "areaKey": "jaipur-sindhi-camp",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-094EBRY5",
+   "landmark": "Bikaner Raj Hans Hotel",
+   "exact": true,
+   "cell": [
+    23283,
+    13837
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit - Tonk Phatak",
+  "area": "Tonk Phatak",
+  "lng": 75.8,
+  "lat": 26.875,
+  "props": {
+   "slug": "blinkit-jaipur-tonk-phatak-sahakar-marg",
+   "platform": "blinkit",
+   "name": "Blinkit - Tonk Phatak",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Tonk Phatak",
+   "areaKey": "jaipur-tonk-phatak",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-6WJJPTS7",
+   "landmark": "Sahakar Marg",
+   "exact": true,
+   "cell": [
+    23283,
+    13842
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Tuwariyan Ki Dhani",
+  "area": "Tuwariyan Ki Dhani",
+  "lng": 75.865,
+  "lat": 26.779,
+  "props": {
+   "slug": "blinkit-jaipur-tuwariyan-ki-dhani-new-jeevan-boys",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Tuwariyan Ki Dhani",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Tuwariyan Ki Dhani",
+   "areaKey": "jaipur-tuwariyan-ki-dhani",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-5D8QHBQN",
+   "landmark": "New Jeevan Boys PG",
+   "exact": true,
+   "cell": [
+    23289,
+    13852
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Vaishali Nagar",
+  "area": "Vaishali Nagar",
+  "lng": 75.733,
+  "lat": 26.9,
+  "props": {
+   "slug": "blinkit-jaipur-vaishali-nagar-fashion-swag",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Vaishali Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Vaishali Nagar",
+   "areaKey": "jaipur-vaishali-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-TC154JJU",
+   "landmark": "Fashion Swag",
+   "exact": true,
+   "cell": [
+    23277,
+    13840
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Vidyadhar Nagar",
+  "area": "Vidyadhar Nagar",
+  "lng": 75.779,
+  "lat": 26.956,
+  "props": {
+   "slug": "blinkit-jaipur-vidyadhar-nagar-dwarka-sweets",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Vidyadhar Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Vidyadhar Nagar",
+   "areaKey": "jaipur-vidyadhar-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-8N1Q6617",
+   "landmark": "Dwarka Sweets",
+   "exact": true,
+   "cell": [
+    23281,
+    13834
+   ]
+  }
+ },
+ {
+  "platform": "blinkit",
+  "name": "Blinkit Store - Ward Number 18",
+  "area": "Ward Number 18",
+  "lng": 75.719,
+  "lat": 26.886,
+  "props": {
+   "slug": "blinkit-jaipur-ward-number-18-shree-ganesham-apartment",
+   "platform": "blinkit",
+   "name": "Blinkit Store - Ward Number 18",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Ward Number 18",
+   "areaKey": "jaipur-ward-number-18",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-XPN5BJFW",
+   "landmark": "Shree Ganesham Apartment",
+   "exact": true,
+   "cell": [
+    23276,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Patrika Gate",
+  "area": "Adinath Nagar",
+  "lng": 75.801,
+  "lat": 26.852,
+  "props": {
+   "slug": "zepto-jaipur-adinath-nagar-ganapati-paradise-marriage",
+   "platform": "zepto",
+   "name": "JAI-Patrika Gate",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Adinath Nagar",
+   "areaKey": "jaipur-adinath-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-2R4K4CTV",
+   "landmark": "Ganapati Paradise Marriage Garden",
+   "exact": true,
+   "cell": [
+    23283,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Krishna Nagar",
+  "area": "Anand Nagar",
+  "lng": 75.739,
+  "lat": 26.924,
+  "props": {
+   "slug": "zepto-jaipur-anand-nagar-anurag-mathur",
+   "platform": "zepto",
+   "name": "JAI-Krishna Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Anand Nagar",
+   "areaKey": "jaipur-anand-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-Q2XHJYP2",
+   "landmark": "Anurag Mathur",
+   "exact": true,
+   "cell": [
+    23277,
+    13837
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-C Sceme",
+  "area": "Ashok Nagar",
+  "lng": 75.8,
+  "lat": 26.905,
+  "props": {
+   "slug": "zepto-jaipur-ashok-nagar-chomu-house",
+   "platform": "zepto",
+   "name": "JAI-C Sceme",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Ashok Nagar",
+   "areaKey": "jaipur-ashok-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-3K901MRY",
+   "landmark": "Chomu House",
+   "exact": true,
+   "cell": [
+    23283,
+    13839
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Nirman Nagar",
+  "area": "Brijlalpura",
+  "lng": 75.746,
+  "lat": 26.891,
+  "props": {
+   "slug": "zepto-jaipur-brijlalpura-ajab-shahar",
+   "platform": "zepto",
+   "name": "JAI-Nirman Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Brijlalpura",
+   "areaKey": "jaipur-brijlalpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-8JCY41MN",
+   "landmark": "Ajab Shahar",
+   "exact": true,
+   "cell": [
+    23278,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Chitrakoot",
+  "area": "Chitrakoot",
+  "lng": 75.738,
+  "lat": 26.904,
+  "props": {
+   "slug": "zepto-jaipur-chitrakoot",
+   "platform": "zepto",
+   "name": "JAI-Chitrakoot",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Chitrakoot",
+   "areaKey": "jaipur-chitrakoot",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-VZ3T5E59",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23277,
+    13839
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Gangapur city",
+  "area": "Gangapur City",
+  "lng": 75.774,
+  "lat": 26.853,
+  "props": {
+   "slug": "zepto-jaipur-gangapur-city",
+   "platform": "zepto",
+   "name": "JAI-Gangapur city",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Gangapur City",
+   "areaKey": "jaipur-gangapur-city",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-4QRVRHD3",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23281,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Govind Nagar West",
+  "area": "Govind Nagar West",
+  "lng": 75.831,
+  "lat": 26.946,
+  "props": {
+   "slug": "zepto-jaipur-govind-nagar-west",
+   "platform": "zepto",
+   "name": "JAI-Govind Nagar West",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Govind Nagar West",
+   "areaKey": "jaipur-govind-nagar-west",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-F54SZPZ3",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23286,
+    13835
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Jagatpura",
+  "area": "Jagatpura",
+  "lng": 75.879,
+  "lat": 26.803,
+  "props": {
+   "slug": "zepto-jaipur-jagatpura-o2-gym",
+   "platform": "zepto",
+   "name": "JAI-Jagatpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jagatpura",
+   "areaKey": "jaipur-jagatpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-3PDN0VND",
+   "landmark": "O2 Gym Jaipur",
+   "exact": true,
+   "cell": [
+    23290,
+    13850
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Indira Gandhi Nagar",
+  "area": "Jaipur",
+  "lng": 75.865,
+  "lat": 26.841,
+  "props": {
+   "slug": "zepto-jaipur-jaipur-3ma367",
+   "platform": "zepto",
+   "name": "JAI-Indira Gandhi Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-ACXF1KVJ",
+   "landmark": "3Ma/367",
+   "exact": true,
+   "cell": [
+    23289,
+    13846
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Railway Colony",
+  "area": "Jaipur",
+  "lng": 75.843,
+  "lat": 26.829,
+  "props": {
+   "slug": "zepto-jaipur-jaipur-4setar-plot-no",
+   "platform": "zepto",
+   "name": "JAI-Railway Colony",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-8HPQXRE8",
+   "landmark": "4setar Plot No",
+   "exact": true,
+   "cell": [
+    23287,
+    13847
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Govindpura",
+  "area": "Jaipur",
+  "lng": 75.713,
+  "lat": 26.96,
+  "props": {
+   "slug": "zepto-jaipur-jaipur-g66",
+   "platform": "zepto",
+   "name": "JAI-Govindpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-2S66Z5R4",
+   "landmark": "Kardhani Govindpura",
+   "exact": true,
+   "cell": [
+    23275,
+    13834
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Adarsh Nagar",
+  "area": "Jaipur",
+  "lng": 75.828,
+  "lat": 26.91,
+  "props": {
+   "slug": "zepto-jaipur-jaipur-rajeev-gandhi-marg",
+   "platform": "zepto",
+   "name": "JAI-Adarsh Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-RKBNFM9=",
+   "landmark": "Rajeev Gandhi Marg",
+   "exact": true,
+   "cell": [
+    23286,
+    13839
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Suraj Nagar",
+  "area": "Jhotwara",
+  "lng": 75.734,
+  "lat": 26.948,
+  "props": {
+   "slug": "zepto-jaipur-jhotwara-guru-training-academy",
+   "platform": "zepto",
+   "name": "JAI-Suraj Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jhotwara",
+   "areaKey": "jaipur-jhotwara",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-9TZKXJFW",
+   "landmark": "Guru Training Academy Of Fire And Safety Management Jhotwara Jaipur",
+   "exact": true,
+   "cell": [
+    23277,
+    13835
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Jotwara",
+  "area": "Jotwara",
+  "lng": 75.761,
+  "lat": 26.939,
+  "props": {
+   "slug": "zepto-jaipur-jotwara",
+   "platform": "zepto",
+   "name": "JAI-Jotwara",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jotwara",
+   "areaKey": "jaipur-jotwara",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-EVFHKZT2",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23279,
+    13836
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Chordia City",
+  "area": "Lalarpura",
+  "lng": 75.714,
+  "lat": 26.896,
+  "props": {
+   "slug": "zepto-jaipur-lalarpura-sleepwell-gallery",
+   "platform": "zepto",
+   "name": "JAI-Chordia City",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Lalarpura",
+   "areaKey": "jaipur-lalarpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-QM0QGNC9",
+   "landmark": "SleepWell Gallery",
+   "exact": true,
+   "cell": [
+    23275,
+    13840
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Mahesh Nagar",
+  "area": "Mahesh Nagar",
+  "lng": 75.792,
+  "lat": 26.888,
+  "props": {
+   "slug": "zepto-jaipur-mahesh-nagar",
+   "platform": "zepto",
+   "name": "JAI-Mahesh Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mahesh Nagar",
+   "areaKey": "jaipur-mahesh-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-Y9B8YHAY",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23282,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Malviya Nagar",
+  "area": "Malviya Nagar",
+  "lng": 75.826,
+  "lat": 26.849,
+  "props": {
+   "slug": "zepto-jaipur-malviya-nagar",
+   "platform": "zepto",
+   "name": "JAI-Malviya Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Malviya Nagar",
+   "areaKey": "jaipur-malviya-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-9SK1H60G",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23285,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Mansarovar",
+  "area": "Mansarovar",
+  "lng": 75.765,
+  "lat": 26.867,
+  "props": {
+   "slug": "zepto-jaipur-mansarovar-kaya-etiquetters-unisex",
+   "platform": "zepto",
+   "name": "JAI-Mansarovar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mansarovar",
+   "areaKey": "jaipur-mansarovar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-HB49ZHNE",
+   "landmark": "Kaya Etiquetters UniSex Salon & Makeup Academy",
+   "exact": true,
+   "cell": [
+    23280,
+    13843
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Kalyanpura",
+  "area": "Mansarovar",
+  "lng": 75.756,
+  "lat": 26.849,
+  "props": {
+   "slug": "zepto-jaipur-mansarovar-m4-autoexperts",
+   "platform": "zepto",
+   "name": "JAI-Kalyanpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mansarovar",
+   "areaKey": "jaipur-mansarovar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-18PQV1P9",
+   "landmark": "M4 Autoexperts",
+   "exact": true,
+   "cell": [
+    23279,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Murlipura Scheme",
+  "area": "Murlipura Scheme",
+  "lng": 75.756,
+  "lat": 26.987,
+  "props": {
+   "slug": "zepto-jaipur-murlipura-scheme",
+   "platform": "zepto",
+   "name": "JAI-Murlipura Scheme",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Murlipura Scheme",
+   "areaKey": "jaipur-murlipura-scheme",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-FQZCHKJF",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23279,
+    13831
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Pratap Nagar",
+  "area": "Pratap Nagar",
+  "lng": 75.829,
+  "lat": 26.809,
+  "props": {
+   "slug": "zepto-jaipur-pratap-nagar-aakash-institute",
+   "platform": "zepto",
+   "name": "JAI-Pratap Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Pratap Nagar",
+   "areaKey": "jaipur-pratap-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-ZT204NYV",
+   "landmark": "Aakash Institute Pratap Nagar",
+   "exact": true,
+   "cell": [
+    23286,
+    13849
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Hawasadak",
+  "area": "Ramnagar",
+  "lng": 75.767,
+  "lat": 26.884,
+  "props": {
+   "slug": "zepto-jaipur-ramnagar-raj-fleet-management",
+   "platform": "zepto",
+   "name": "JAI-Hawasadak",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Ramnagar",
+   "areaKey": "jaipur-ramnagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-3JJBGN9V",
+   "landmark": "Raj Fleet Management",
+   "exact": true,
+   "cell": [
+    23280,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Ramnagariya",
+  "area": "Ramnagariya",
+  "lng": 75.854,
+  "lat": 26.817,
+  "props": {
+   "slug": "zepto-jaipur-ramnagariya",
+   "platform": "zepto",
+   "name": "JAI-Ramnagariya",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Ramnagariya",
+   "areaKey": "jaipur-ramnagariya",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-P4T80RG2",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23288,
+    13848
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Sanganer",
+  "area": "Sanganer",
+  "lng": 75.813,
+  "lat": 26.808,
+  "props": {
+   "slug": "zepto-jaipur-sanganer",
+   "platform": "zepto",
+   "name": "JAI-Sanganer",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Sanganer",
+   "areaKey": "jaipur-sanganer",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-9CZ8X8W2",
+   "landmark": null,
+   "exact": false,
+   "cell": [
+    23284,
+    13849
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Kankha Di Dhani",
+  "area": "Sanganer",
+  "lng": 75.766,
+  "lat": 26.821,
+  "props": {
+   "slug": "zepto-jaipur-sanganer-samarpan-by-united",
+   "platform": "zepto",
+   "name": "JAI-Kankha Di Dhani",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Sanganer",
+   "areaKey": "jaipur-sanganer",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-Y0T6KAAP",
+   "landmark": "Samarpan By United Delights",
+   "exact": true,
+   "cell": [
+    23280,
+    13848
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Bani Park",
+  "area": "Shastri Nagar",
+  "lng": 75.801,
+  "lat": 26.935,
+  "props": {
+   "slug": "zepto-jaipur-shastri-nagar-astra-the-shooters",
+   "platform": "zepto",
+   "name": "JAI-Bani Park",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Shastri Nagar",
+   "areaKey": "jaipur-shastri-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-WCA9YVPM",
+   "landmark": "Astra The Shooter's Hub (air Rifle & Pistol Shooting Range)",
+   "exact": true,
+   "cell": [
+    23283,
+    13836
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Tonk Phatak",
+  "area": "Tonk Phatak",
+  "lng": 75.789,
+  "lat": 26.88,
+  "props": {
+   "slug": "zepto-jaipur-tonk-phatak-vandana-tution-center",
+   "platform": "zepto",
+   "name": "JAI-Tonk Phatak",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Tonk Phatak",
+   "areaKey": "jaipur-tonk-phatak",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-N0BW42KF",
+   "landmark": "Vandana Tution Center",
+   "exact": true,
+   "cell": [
+    23282,
+    13842
+   ]
+  }
+ },
+ {
+  "platform": "zepto",
+  "name": "JAI-Vidhya Nagar",
+  "area": "Vidyadhar Nagar",
+  "lng": 75.775,
+  "lat": 26.957,
+  "props": {
+   "slug": "zepto-jaipur-vidyadhar-nagar-dwarka-sweets",
+   "platform": "zepto",
+   "name": "JAI-Vidhya Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Vidyadhar Nagar",
+   "areaKey": "jaipur-vidyadhar-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-GF8Y9JMZ",
+   "landmark": "Dwarka Sweets",
+   "exact": true,
+   "cell": [
+    23281,
+    13834
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Brijlalpura",
+  "area": "Brijlalpura",
+  "lng": 75.746,
+  "lat": 26.88,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-brijlalpura-dtdc-courier-service",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Brijlalpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Brijlalpura",
+   "areaKey": "jaipur-brijlalpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-S4W4W8WR",
+   "landmark": "DTDC Courier Service",
+   "exact": true,
+   "cell": [
+    23278,
+    13842
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Jagatpura",
+  "area": "Jagatpura",
+  "lng": 75.826,
+  "lat": 26.83,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-jagatpura-hanuman-mandir-shiv",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Jagatpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jagatpura",
+   "areaKey": "jaipur-jagatpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-HHKHZXZQ",
+   "landmark": "Hanuman Mandir Shiv Mandir Vinod Swami",
+   "exact": true,
+   "cell": [
+    23285,
+    13847
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Jagatpura",
+  "area": "Jagatpura",
+  "lng": 75.866,
+  "lat": 26.807,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-jagatpura-state-bank-of",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Jagatpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jagatpura",
+   "areaKey": "jaipur-jagatpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-Z5XVAKG7",
+   "landmark": "State Bank Of India",
+   "exact": true,
+   "cell": [
+    23289,
+    13849
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Jaipur",
+  "area": "Jaipur",
+  "lng": 75.867,
+  "lat": 26.836,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-jaipur-3ma367",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Jaipur",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-J029T819",
+   "landmark": "3Ma/367",
+   "exact": true,
+   "cell": [
+    23289,
+    13846
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Jaipur",
+  "area": "Jaipur",
+  "lng": 75.822,
+  "lat": 26.798,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-jaipur-bhairav-ji-cir",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Jaipur",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-N4N1G8JU",
+   "landmark": "Bhairav Ji Cir",
+   "exact": true,
+   "cell": [
+    23285,
+    13850
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Jaipur",
+  "area": "Jaipur",
+  "lng": 75.742,
+  "lat": 26.913,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-jaipur-gautam-marg",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Jaipur",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jaipur",
+   "areaKey": "jaipur-jaipur",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-QBTWVPN8",
+   "landmark": "Gautam Marg",
+   "exact": true,
+   "cell": [
+    23278,
+    13838
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Jhotwara",
+  "area": "Jhotwara",
+  "lng": 75.746,
+  "lat": 26.943,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-jhotwara-guru-training-academy",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Jhotwara",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Jhotwara",
+   "areaKey": "jaipur-jhotwara",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-ERCHS99C",
+   "landmark": "Guru Training Academy Of Fire And Safety Management Jhotwara Jaipur",
+   "exact": true,
+   "cell": [
+    23278,
+    13835
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Lalarpura",
+  "area": "Lalarpura",
+  "lng": 75.712,
+  "lat": 26.897,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-lalarpura-sleepwell-gallery",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Lalarpura",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Lalarpura",
+   "areaKey": "jaipur-lalarpura",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-J141Q6PF",
+   "landmark": "SleepWell Gallery",
+   "exact": true,
+   "cell": [
+    23275,
+    13840
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Lalkothi",
+  "area": "Lalkothi",
+  "lng": 75.797,
+  "lat": 26.88,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-lalkothi-national-insurance-company",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Lalkothi",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Lalkothi",
+   "areaKey": "jaipur-lalkothi",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-C3BGAEC5",
+   "landmark": "National Insurance Company Limited",
+   "exact": true,
+   "cell": [
+    23283,
+    13842
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Malviya Nagar",
+  "area": "Malviya Nagar",
+  "lng": 75.812,
+  "lat": 26.852,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-malviya-nagar-hotel-silver-inn",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Malviya Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Malviya Nagar",
+   "areaKey": "jaipur-malviya-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-J2E20DV5",
+   "landmark": "Hotel Silver Inn",
+   "exact": true,
+   "cell": [
+    23284,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Mansarovar",
+  "area": "Mansarovar",
+  "lng": 75.779,
+  "lat": 26.848,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-mansarovar-legacy",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Mansarovar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mansarovar",
+   "areaKey": "jaipur-mansarovar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-JMGN23S4",
+   "landmark": "Jaipur Legacy",
+   "exact": true,
+   "cell": [
+    23281,
+    13845
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Mansarovar",
+  "area": "Mansarovar",
+  "lng": 75.743,
+  "lat": 26.865,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-mansarovar-townhouse-by-my",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Mansarovar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Mansarovar",
+   "areaKey": "jaipur-mansarovar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-CS1X4YA$",
+   "landmark": "Townhouse By My Stay",
+   "exact": true,
+   "cell": [
+    23278,
+    13843
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Raja Park",
+  "area": "Raja Park",
+  "lng": 75.837,
+  "lat": 26.894,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-raja-park-discount-fashion-hub",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Raja Park",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Raja Park",
+   "areaKey": "jaipur-raja-park",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-BX94G0Y3",
+   "landmark": "Discount Fashion Hub",
+   "exact": true,
+   "cell": [
+    23286,
+    13840
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Ramnagar",
+  "area": "Ramnagar",
+  "lng": 75.781,
+  "lat": 26.892,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-ramnagar-raj-fleet-management",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Ramnagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Ramnagar",
+   "areaKey": "jaipur-ramnagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-8E60SM0J",
+   "landmark": "Raj Fleet Management",
+   "exact": true,
+   "cell": [
+    23281,
+    13841
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Shastri Nagar",
+  "area": "Shastri Nagar",
+  "lng": 75.8,
+  "lat": 26.941,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-shastri-nagar-astra-the-shooters",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Shastri Nagar",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Shastri Nagar",
+   "areaKey": "jaipur-shastri-nagar",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-SPD4KMAY",
+   "landmark": "Astra The Shooter's Hub (air Rifle & Pistol Shooting Range)",
+   "exact": true,
+   "cell": [
+    23283,
+    13836
+   ]
+  }
+ },
+ {
+  "platform": "swiggy_instamart",
+  "name": "Swiggy Instamart - Vishwakarma Industrial Area",
+  "area": "Vishwakarma Industrial Area",
+  "lng": 75.776,
+  "lat": 26.98,
+  "props": {
+   "slug": "swiggy-instamart-jaipur-vishwakarma-industrial-area-cotfab-india",
+   "platform": "swiggy_instamart",
+   "name": "Swiggy Instamart - Vishwakarma Industrial Area",
+   "city": "Jaipur",
+   "citySlug": "jaipur",
+   "area": "Vishwakarma Industrial Area",
+   "areaKey": "jaipur-vishwakarma-industrial-area",
+   "state": "Rajasthan",
+   "cityTier": "tier_1_non_metro",
+   "key": "QCM-FFGAA8B1",
+   "landmark": "Cotfab India",
+   "exact": true,
+   "cell": [
+    23281,
+    13832
+   ]
+  }
+ }
+]

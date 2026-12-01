@@ -59,7 +59,9 @@
   const STATUS_TXT = { likely: "Likely delivers", borderline: "Borderline", unlikely: "Unlikely" };
 
   // ---------- state ----------
-  let DATA, BY_ID = {};
+  let DATA, BY_ID = {}, city = "udaipur";
+  const datasets = {};
+  const cityHash = (path = "") => city === "jaipur" ? `#/jaipur/${path}` : `#/${path}`;
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
@@ -76,7 +78,10 @@
     mobileMap: false,
   };
   const persist = () => {
-    store.set("udr_cat", S.cat); store.set("udr_sort", S.sort); store.set("udr_map", S.showMap);
+    // Preserve the original Udaipur key; Jaipur has its own category preference.
+    if (city === "udaipur") { store.set("udr_cat", S.cat); }
+    else { store.set("jaipur_cat", S.cat); }
+    store.set("udr_sort", S.sort); store.set("udr_map", S.showMap);
     store.set("udr_stores", S.showStores); store.set("udr_quick", [...S.quick]); store.set("udr_f", S.f);
     store.set("udr_saved", [...S.saved]); store.set("udr_visited", [...S.visited]);
   };
@@ -89,7 +94,7 @@
     { id: "pool", label: "Has a pool", test: (l) => l.hasPool },
     { id: "br3", label: "3+ bedrooms", test: (l) => (l.bedrooms || 0) >= 3 },
     { id: "r48", label: "Rated 4.8+", test: (l) => (l.rating || 0) >= 4.8 },
-    { id: "near", label: "Within 5 km of City Palace", test: (l) => (l.kmCityPalace ?? 99) <= 5 },
+    { id: "near", get label() { return `Within ${city === "jaipur" ? 10 : 5} km of City Palace`; }, test: (l) => (l.kmCityPalace ?? Infinity) <= (city === "jaipur" ? 10 : 5) },
   ];
   const SORTS = {
     recommended: { label: "Our order", fn: (a, b) => (a.collection === b.collection ? a.rank - b.rank : a.collection === "nye" ? -1 : 1) },
@@ -129,7 +134,7 @@
     clearTimeout(toast._t); toast._t = setTimeout(() => t.classList.remove("show"), 2200);
   }
   function updateSavedCount() {
-    const c = $("#savedcount"); c.textContent = S.saved.size; c.classList.toggle("zero", !S.saved.size);
+    const c = $("#savedcount"), n = [...S.saved].filter((id) => BY_ID[id]).length; c.textContent = n; c.classList.toggle("zero", !n);
   }
   function toggleSave(id) {
     if (S.saved.has(id)) { S.saved.delete(id); toast("Removed from your shortlist"); }
@@ -140,7 +145,7 @@
   }
   const typeLine = (l) => {
     const t = (l.propertyType || "Home").replace(/^Entire /, "");
-    return `${t[0].toUpperCase() + t.slice(1)} in Udaipur`;
+    return `${t[0].toUpperCase() + t.slice(1)} in ${DATA.trip.city}`;
   };
   const kmLine = (l) => (l.kmCityPalace != null ? `${l.kmCityPalace} km from City Palace` : "");
   const ratingHtml = (l) => l.rating
@@ -156,7 +161,7 @@
     const badge = l.topFavourite ? `<span class="pill-badge">${ICON.trophy} Top guest favourite</span>`
       : l.guestFavourite ? `<span class="pill-badge">Guest favourite</span>`
       : l.isNew ? `<span class="pill-badge">New</span>` : "";
-    return `<a class="card" href="#/l/${l.id}" data-id="${l.id}">
+    return `<a class="card" href="${cityHash(`l/${l.id}`)}" data-id="${l.id}">
       <div class="media">
         <div class="track-img">${photos.map((p) => `<img src="${esc(img(p))}" alt="" loading="lazy" decoding="async" draggable="false">`).join("")}</div>
         ${badge}
@@ -228,7 +233,7 @@
     return g;
   }
   function mapCard(l) {
-    return `<a class="mapcard" href="#/l/${l.id}"><img src="${esc(img(l.photos[0], 480))}" alt="">
+    return `<a class="mapcard" href="${cityHash(`l/${l.id}`)}"><img src="${esc(img(l.photos[0], 480))}" alt="">
       <div class="b"><div class="row1" style="display:flex;justify-content:space-between;gap:8px"><span class="t">${esc(typeLine(l))}</span>${ratingHtml(l)}</div>
       <div class="muted">${esc(l.name)}</div><div style="margin-top:4px"><b>${inr(l.total)}</b> for 3 nights · ${inr(l.perPersonStay)}/person</div>${qcBadges(l)}</div></a>`;
   }
@@ -253,12 +258,23 @@
       m.on("mouseout", () => { const c = $(`.card[data-id="${l.id}"]`); c && c.classList.remove("hl"); });
       markerById[l.id] = m;
     }
-    if (pts.length) map.fitBounds(pts, { padding: [40, 40], maxZoom: 14 }); else map.setView([24.585, 73.71], 12);
+    let fitPoints = pts;
+    if (city === "jaipur") {
+      const center = DATA.landmarks[0];
+      const local = list.filter((l) => l.lat != null && l.lng != null && l.kmCityPalace != null && l.kmCityPalace <= 30);
+      if (local.length) {
+        const centerPoint = L.latLng(center.lat, center.lng);
+        const nearbyStores = DATA.stores.filter((s) => centerPoint.distanceTo([s.lat, s.lng]) <= 30000);
+        fitPoints = [[center.lat, center.lng], ...local.map((l) => [l.lat, l.lng]), ...nearbyStores.map((s) => [s.lat, s.lng])];
+      }
+    }
+    if (fitPoints.length) map.fitBounds(fitPoints, { padding: [40, 40], maxZoom: 14 }); else map.setView([DATA.landmarks[0].lat, DATA.landmarks[0].lng], 12);
     const order = list.filter((l) => markerById[l.id]).sort((a, b) => (S.saved.has(b.id) - S.saved.has(a.id)));
     const declutter = () => {
       const placed = [];
       for (const l of order) {
-        const m = markerById[l.id], el = m.getElement()?.querySelector(".ppin"); if (!el) continue;
+        const m = markerById[l.id]; if (!m || !map) continue;
+        const el = m.getElement()?.querySelector(".ppin"); if (!el) continue;
         const pt = map.latLngToContainerPoint(m.getLatLng());
         const w = 62, h = 28;
         const hit = placed.some((q) => Math.abs(q.x - pt.x) < w && Math.abs(q.y - pt.y) < h);
@@ -287,7 +303,7 @@
   function showMapSheet(el, l) {
     if (sheetPin) highlightPin(sheetPin, false);
     sheetPin = l.id; highlightPin(l.id, true);
-    el.innerHTML = `<a class="msheet" href="#/l/${l.id}"><img src="${esc(img(l.photos[0], 480))}" alt="">
+    el.innerHTML = `<a class="msheet" href="${cityHash(`l/${l.id}`)}"><img src="${esc(img(l.photos[0], 480))}" alt="">
       <div class="b"><div class="t">${esc(typeLine(l))}</div><div class="n">${esc(l.name)}</div>
       <div class="rr">${ratingHtml(l)}<span class="muted">${esc(kmLine(l))}</span></div>
       <div class="pr"><b>${inr(l.total)}</b> · ${inr(l.perPersonStay)}/person</div>${qcBadges(l)}</div></a>
@@ -317,7 +333,7 @@
       <div class="catbar">
         <div class="catbar-inner">
           <div class="cats" role="tablist">
-            ${[["all", "All stays", ICON.all], ["nye", "NYE stays", ICON.nye], ["pool", "Pool villas", ICON.pool]].map(([k, t, ic]) =>
+            ${(city === "jaipur" ? [["pool", "Pool villas", ICON.pool]] : [["all", "All stays", ICON.all], ["nye", "NYE stays", ICON.nye], ["pool", "Pool villas", ICON.pool]]).map(([k, t, ic]) =>
               `<button class="cat ${S.cat === k ? "on" : ""}" data-cat="${k}" role="tab" aria-selected="${S.cat === k}">${ic}<span>${t} <span class="n">${counts[k]}</span></span></button>`).join("")}
           </div>
           <div class="bar-actions">
@@ -356,7 +372,7 @@
     if (split && list.length) buildResultsMap($("#map"), list);
     else if (S.mobileMap) buildResultsMap($("#mmap"), list);
     else if (map) { map.remove(); map = null; markerById = {}; }
-    document.title = "Udaipur NYE stays · our shortlist";
+    document.title = `${DATA.trip.city} NYE stays · our shortlist`;
   }
 
   function clearFilters() { S.quick.clear(); S.f = { min: null, max: null, minBedrooms: 0, apps: [] }; persist(); viewHome(); }
@@ -400,7 +416,7 @@
   let lpMap = null;
   function viewListing(id) {
     const l = BY_ID[id];
-    if (!l) { app().innerHTML = `<div class="lp"><div class="empty"><h2>Listing not found</h2><a href="#/">Back to all stays</a></div></div>`; return; }
+    if (!l) { app().innerHTML = `<div class="lp"><div class="empty"><h2>Listing not found</h2><a href="${cityHash()}">Back to all stays</a></div></div>`; return; }
     S.visited.add(id); persist();
     const p = l.photos;
     const share = ` <button class="linkbtn" id="lpshare">${ICON.share} Share</button>
@@ -418,11 +434,11 @@
     app().innerHTML = `<article class="lp">
       <div class="mhero">
         <div class="mtrack" id="mtrack">${p.map((u, i) => `<img src="${esc(img(u, 960))}" alt="${esc(l.photoLabels[i] || "")}" loading="lazy" decoding="async" data-i="${i}">`).join("")}</div>
-        <a class="mh-btn mh-back" href="#/" id="mback" aria-label="Back to all stays">${ICON.back}</a>
+        <a class="mh-btn mh-back" href="${cityHash()}" id="mback" aria-label="Back to all stays">${ICON.back}</a>
         <div class="mh-right"><button class="mh-btn" id="mshare" aria-label="Share">${ICON.share}</button><button class="mh-btn ${S.saved.has(id) ? "on" : ""}" data-heart="${id}" aria-label="Save" aria-pressed="${S.saved.has(id)}">${heartSvg}</button></div>
         <span class="mh-count" id="mcount">1 / ${p.length}</span>
       </div>
-      <a class="lp-back" href="#/" id="lpback">${ICON.back} All stays</a>
+      <a class="lp-back" href="${cityHash()}" id="lpback">${ICON.back} All stays</a>
       <div class="lp-title"><h1>${esc(l.name)}</h1><div class="lp-actions">${share}</div></div>
       <div class="pgrid">${p.slice(0, 5).map((u, i) => `<button data-photo="${i}" aria-label="Open photo ${i + 1}"><img src="${esc(img(u, i ? 720 : 1200))}" alt="${esc(l.photoLabels[i] || "")}" ${i ? 'loading="lazy"' : ""}></button>`).join("")}
         <button class="showall" id="showall">${ICON.grid} Show all ${p.length} photos</button></div>
@@ -437,9 +453,9 @@
           <div class="sec mprice"><h2>Price for 6 guests</h2>
             <div class="lines"><div><span>3 nights total</span><b>${inr(l.total)}</b></div><div><span>Split 6 ways</span><span>${inr(l.perPersonStay)} each</span></div><div><span>Per person, per night</span><span>${inr(l.perPersonNight)}</span></div>
             <div><span>Dates</span><span>29 Dec – 1 Jan</span></div><div><span>Cancellation</span><span>${l.freeCancellation ? "Free cancellation" : "See Airbnb"}</span></div></div>${live}</div>
-          ${host.name ? `<div class="sec host">${host.photo ? `<img src="${esc(img(host.photo, 240))}" alt="">` : ""}<div><div class="n">Hosted by ${esc(host.name)}</div><div class="s">${esc([host.isSuperhost ? "Superhost" : host.title, hostStats].filter(Boolean).join(" · "))}</div></div></div>` : ""}
+          ${host.name ? `<div class="sec host">${host.photo ? `<img class="host-photo" src="${esc(host.photo)}" alt="">` : ""}<span class="host-initial" ${host.photo ? "hidden" : ""} aria-hidden="true">${esc(host.name.trim().charAt(0).toUpperCase())}</span><div><div class="n">Hosted by ${esc(host.name)}</div><div class="s">${esc([host.isSuperhost ? "Superhost" : host.title, hostStats].filter(Boolean).join(" · "))}</div></div></div>` : ""}
           <div class="sec"><h2>Quick commerce for NYE supplies</h2>
-            <div class="qcbox">${APPS.map((a) => { const d = l.delivery[a.key]; if (!d) return "";
+            <div class="qcbox">${!Object.keys(l.delivery).length ? "<p>Coverage data unavailable for this location.</p>" : ""}${APPS.map((a) => { const d = l.delivery[a.key]; if (!d) return "";
               return `<div class="qcrow"><div class="logo ${a.key}">${a.short}</div><div><div class="n">${a.name}</div><div class="d">Nearest dark store: ${esc(d.storeArea || d.store)}, ${d.km} km away (straight line)</div></div><span class="status ${d.status}">${STATUS_TXT[d.status]}</span></div>`; }).join("")}</div>
             <p class="fine">An estimate from public dark-store locations: within 3 km usually delivers, 3–5 km is borderline, beyond 5 km usually not. Check the app with the exact address before relying on it, especially late on 31 Dec.</p></div>
           ${l.highlights.length ? `<div class="sec"><div class="hl-list">${l.highlights.slice(0, 4).map((h) => `<div class="hl-item">${HL_ICON}<div><div class="t">${esc(h.title)}</div>${h.body ? `<div class="d">${esc(h.body)}</div>` : ""}</div></div>`).join("")}</div></div>` : ""}
@@ -450,7 +466,7 @@
           ${l.categoryRatings.length ? `<div class="sec"><div class="bigrating">${ICON.star.replace("<svg", '<svg width="20" height="20"')} ${l.rating} · ${plural(l.reviews || 0, "review")}</div>
             <div class="catratings">${l.categoryRatings.map((c) => `<div><div class="lbl">${esc(c.label)}</div><div class="val">${esc(c.rating)}</div></div>`).join("")}</div>
             ${airbnbLink ? `<p class="fine">Read the guest reviews on <a href="${esc(airbnbLink)}#reviews" target="_blank" rel="noopener">Airbnb</a>.</p>` : ""}</div>` : ""}
-          <div class="sec"><h2>Where you'll be</h2><p class="muted" style="margin-top:-10px">${esc(l.area || "Udaipur, Rajasthan, India")}. Airbnb shows an approximate location; the exact address comes after booking.</p><div class="lpmap" id="lpmap"></div></div>
+          <div class="sec"><h2>Where you'll be</h2><p class="muted" style="margin-top:-10px">${esc(l.area || `${DATA.trip.city}, Rajasthan, India`)}. Airbnb shows an approximate location; the exact address comes after booking.</p><div class="lpmap" id="lpmap"></div></div>
           ${l.houseRules.length || l.safety.length ? `<div class="sec"><h2>Things to know</h2><div class="rules">
             ${l.houseRules.map((g) => `<div><h3>${esc(g.title || "House rules")}</h3><ul>${g.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul></div>`).join("")}
             ${l.safety.map((g) => `<div><h3>${esc(g.title || "Safety & property")}</h3><ul>${g.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul></div>`).join("")}
@@ -475,8 +491,10 @@
         ${airbnbLink ? `<a class="cta" href="${esc(airbnbLink)}" target="_blank" rel="noopener">Check on Airbnb</a>` : ""}</div></div>
     </article>`;
 
+    const hostPhoto = $(".host-photo");
+    if (hostPhoto) hostPhoto.addEventListener("error", () => { hostPhoto.hidden = true; hostPhoto.nextElementSibling.hidden = false; });
     window.scrollTo(0, 0);
-    document.title = `${l.name} · Udaipur NYE stays`;
+    document.title = `${l.name} · ${DATA.trip.city} NYE stays`;
     app().onclick = (e) => {
       const h = e.target.closest("[data-heart]");
       if (h && h.dataset.heart === id) { e.preventDefault(); toggleSave(id); $$(".cta.ghost").forEach((b) => b.textContent = S.saved.has(id) ? "Saved to shortlist ♥" : "Add to shortlist"); }
@@ -564,33 +582,33 @@
     const shared = Array.isArray(sharedIds);
     const ids = shared ? sharedIds.filter((i) => BY_ID[i]) : [...S.saved].filter((i) => BY_ID[i]);
     const list = ids.map((i) => BY_ID[i]);
-    const shareUrl = `${location.origin}${location.pathname}#/saved/${ids.join(",")}`;
+    const shareUrl = `${location.origin}${location.pathname}${cityHash(`saved/${ids.join(",")}`)}`;
     const total = list.reduce((n, l) => n + (l.perPersonStay || 0), 0);
     app().innerHTML = `<section class="results" style="padding-top:32px">
       <div class="savedhead"><div><h1>${shared ? "A friend's shortlist" : "Your shortlist"}</h1>
-        <p>${list.length ? `${plural(list.length, "stay")} · from ${inr(Math.min(...list.map((l) => l.perPersonStay)))} per person${list.length > 1 ? ` · average ${inr(total / list.length)}` : ""}` : "Tap the heart on any stay to add it here."}</p></div>
+        <p>${DATA.trip.city} shortlist · ${list.length ? `${plural(list.length, "stay")} · from ${inr(Math.min(...list.map((l) => l.perPersonStay)))} per person${list.length > 1 ? ` · average ${inr(total / list.length)}` : ""}` : "Tap the heart on any stay to add it here."}</p></div>
         <div style="display:flex;gap:10px;flex-wrap:wrap">
           ${shared && list.length ? `<button class="btn-dark" id="adopt">Add all to my shortlist</button>` : ""}
           ${!shared && list.length ? `<button class="btn-dark" id="shareSaved">${ICON.share} Share my shortlist</button>` : ""}
-          <a class="btn-outline" href="#/" style="text-decoration:none">Browse all stays</a></div></div>
+          <a class="btn-outline" href="${cityHash()}" style="text-decoration:none">Browse all stays</a></div></div>
       ${list.length ? `<div class="grid" id="grid">${list.map(cardHtml).join("")}</div>`
-        : `<div class="empty"><h2>No saved stays yet</h2><p>As you search, tap the heart icon to save the places you like.</p><a class="btn-dark-outline" style="display:inline-block;text-decoration:none" href="#/">Start exploring</a></div>`}
+        : `<div class="empty"><h2>No saved stays yet</h2><p>As you search, tap the heart icon to save the places you like.</p><a class="btn-dark-outline" style="display:inline-block;text-decoration:none" href="${cityHash()}">Start exploring</a></div>`}
       ${list.length ? `<div class="sec" style="border:0;padding-top:48px"><h2>On the map</h2><div class="lpmap" id="savedmap"></div></div>` : ""}
     </section>`;
     const grid = $("#grid"); if (grid) wireCards(grid);
-    const a = $("#adopt"); if (a) a.onclick = () => { ids.forEach((i) => S.saved.add(i)); persist(); updateSavedCount(); toast(`Added ${plural(ids.length, "stay")} to your shortlist`); location.hash = "#/saved"; };
-    const s = $("#shareSaved"); if (s) s.onclick = () => shareLink(shareUrl, "Our Udaipur NYE shortlist");
+    const a = $("#adopt"); if (a) a.onclick = () => { ids.forEach((i) => S.saved.add(i)); persist(); updateSavedCount(); toast(`Added ${plural(ids.length, "stay")} to your shortlist`); location.hash = cityHash("saved"); };
+    const s = $("#shareSaved"); if (s) s.onclick = () => shareLink(shareUrl, `Our ${DATA.trip.city} NYE shortlist`);
     if (list.length) buildResultsMap($("#savedmap"), list);
-    document.title = (shared ? "Shared shortlist" : "Your shortlist") + " · Udaipur NYE stays";
+    document.title = (shared ? "Shared shortlist" : "Your shortlist") + ` · ${DATA.trip.city} NYE stays`;
     window.scrollTo(0, 0);
   }
 
   // ---------- trip sheet ----------
   function tripInfo() {
     const n = DATA.listings.length;
-    modal("Our trip", `<p style="font-size:16px;margin-top:0"><b>Udaipur, Rajasthan</b><br>Mon 29 Dec 2026 → Thu 1 Jan 2027 · 3 nights · 6 guests</p>
-      <p class="muted">${n} options across two lists we put together: NYE stays (homes and apartments in and around the city) and pool villas (mostly out of town). Heart the ones you like, then share your shortlist link in the group.</p>
-      <p class="muted">Prices are before taxes for the full stay and were checked on 26 Nov 2026. "Per person" splits the total six ways.</p>`);
+    modal("Our trip", `<p style="font-size:16px;margin-top:0"><b>${DATA.trip.city}, Rajasthan</b><br>${city === "udaipur" ? "Mon 29 Dec 2026 → Thu 1 Jan 2027" : "29 Dec 2026 → 1 Jan 2027"} · 3 nights · 6 guests</p>
+      <p class="muted">${n} options ${city === "jaipur" ? "in our pool list" : "across two lists we put together: NYE stays (homes and apartments in and around the city) and pool villas (mostly out of town)"}. Heart the ones you like, then share your shortlist link in the group.</p>
+      <p class="muted">${city === "udaipur" ? "Prices are before taxes for the full stay and were checked on 26 Nov 2026." : "Prices are Airbnb search totals for the full stay and may change at checkout."} "Per person" splits the total six ways.</p>`);
   }
 
   // ---------- router ----------
@@ -598,7 +616,34 @@
   function route() {
     closeModal();
     $$(".gallery, .lightbox").forEach((e) => e.remove()); document.body.style.overflow = "";
-    const h = location.hash.replace(/^#\/?/, "");
+    let h = location.hash.replace(/^#\/?/, "");
+    const requestedCity = h === "jaipur" || h.startsWith("jaipur/") ? "jaipur" : "udaipur";
+    if (requestedCity === "jaipur") h = h.slice(6).replace(/^\//, "");
+    if (!datasets[requestedCity]) {
+      const requestedHash = location.hash;
+      app().innerHTML = '<div class="empty">Loading stays…</div>';
+      fetch(`data/listings_${requestedCity}.json`).then((r) => { if (!r.ok) throw new Error("Could not load listings"); return r.json(); }).then((d) => {
+        datasets[requestedCity] = d;
+        if (location.hash === requestedHash) route();
+      }).catch((err) => { app().innerHTML = `<div class="empty"><h2>Couldn't load the listings</h2><p>${esc(err.message)}</p></div>`; });
+      return;
+    }
+    if (city !== requestedCity) {
+      city = requestedCity;
+      S.cat = city === "jaipur" ? store.get("jaipur_cat", "pool") : store.get("udr_cat", "all");
+      S.mobileMap = false; lastRoute = null;
+    }
+    DATA = datasets[city]; BY_ID = Object.fromEntries(DATA.listings.map((l) => [l.id, l])); updateSavedCount();
+    $("#cityselect").value = city;
+    const checked = new Date(`${DATA.trip.pricesCheckedOn}T00:00:00Z`).toLocaleDateString("en-GB", {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"});
+    $("#price-disclaimer").textContent = city === "udaipur"
+      ? `Prices are for 29 Dec 2026 – 1 Jan 2027, 6 guests, before taxes, checked on ${checked}, and can change. Use "Check on Airbnb" for the live price.`
+      : `Prices are Airbnb search totals for 29 Dec 2026 – 1 Jan 2027, 6 guests, before taxes, checked on ${checked}, and may change at checkout. Use "Check on Airbnb" for the live price.`;
+    $("#savedbtn").href = cityHash("saved"); $(".brand").href = cityHash();
+    const description = `Our shortlist of ${DATA.listings.length} ${DATA.trip.city} homes and pool villas for 29 Dec – 1 Jan, 6 guests. Photos, prices, map and quick-commerce coverage.`;
+    $('meta[name="description"]').content = description;
+    $('meta[property="og:title"]').content = `${DATA.trip.city} NYE stays · our shortlist`;
+    $('meta[property="og:description"]').content = `${DATA.listings.length} homes and pool villas for 29 Dec – 1 Jan, 6 guests. Pick your favourites.`;
     const [a, b] = h.split("/");
     if (lpMap && a !== "l") { lpMap.remove(); lpMap = null; }
     if (a !== "" && a !== undefined) document.body.classList.remove("mapopen");
@@ -614,10 +659,10 @@
 
   // ---------- boot ----------
   fetch("data/listings.json").then((r) => r.json()).then((d) => {
-    DATA = d; d.listings.forEach((l) => (BY_ID[l.id] = l));
-    S.saved = new Set([...S.saved].filter((i) => BY_ID[i]));
+    datasets.udaipur = d;
     updateSavedCount();
     $("#searchpill").onclick = tripInfo;
+    $("#cityselect").onchange = (e) => { location.hash = e.target.value === "jaipur" ? "#/jaipur/" : "#/"; };
     route();
   }).catch((err) => { app().innerHTML = `<div class="empty"><h2>Couldn't load the listings</h2><p>${esc(err.message)}</p></div>`; });
 })();

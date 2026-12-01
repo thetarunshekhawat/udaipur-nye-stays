@@ -60,6 +60,28 @@ def col(hdr, *names):
 
 def main():
     listings = []
+    if "--city=jaipur" in sys.argv:
+        source = json.loads((DATA / "jaipur_pool.json").read_text())
+        rows = list(openpyxl.load_workbook(DATA / "jaipur_pool_villas_photos.xlsx", read_only=True).active.values)[1:]
+        if len(rows) != len(source):
+            raise ValueError("Jaipur source and photo sheet row counts differ")
+        for rank, (r, row) in enumerate(zip(source, rows), 1):
+            urls = list(dict.fromkeys(u for u in re.split(r"\s+", row[-1] or "") if u.startswith("http")))
+            if not set(r["pictures"]).issubset(set(urls)):
+                raise ValueError(f"Photo sheet does not match Jaipur listing {r['id']}")
+            rating, reviews = parse_rating(r["rating"])
+            listings.append({"id": "jaipur-" + str(r["id"]), "airbnbId": str(r["id"]),
+                "airbnbUrl": "https://www.airbnb.co.in/rooms/" + str(r["id"]),
+                "collection": "pool", "rank": rank, "name": r["name"], "propertyType": r["title"].split(" in ")[0],
+                "total": r["price_total_3n"], "perPersonNight": r["per_person_per_night"],
+                "perPersonStay": r["per_person_stay"], "roomsText": r["beds_baths"], **parse_rooms(r["beds_baths"]),
+                "rating": rating, "reviews": reviews, "badges": [r["badges"]] if r["badges"] else [],
+                "freeCancellation": r["free_cancellation"], "kmFromCityPalace": r["km_from_center"],
+                "lat": r["lat"], "lng": r["lng"], "geoSource": "search", "photos": urls})
+        out = DATA / "listings_base_jaipur.json"
+        out.write_text(json.dumps(listings, ensure_ascii=False, indent=1))
+        print(f"wrote {len(listings)} listings -> {out}", file=sys.stderr)
+        return
     for kind, fname in SOURCES:
         ws = openpyxl.load_workbook(DATA / fname).worksheets[0]
         hdr = [c.value for c in ws[1]]

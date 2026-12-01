@@ -1,15 +1,15 @@
-# Udaipur NYE stays
+# Udaipur & Jaipur NYE stays
 
-An Airbnb-style site for browsing the group's shortlist of 86 Udaipur stays for
-**29 Dec 2026 – 1 Jan 2027, 6 guests**: 40 NYE homes and 46 pool villas.
+An Airbnb-style site for browsing the group's shortlists of 86 Udaipur stays and 58 Jaipur pool homes for
+**29 Dec 2026 – 1 Jan 2027, 6 guests**: 40 NYE homes and 46 pool villas in Udaipur, and 58 pool homes in Jaipur.
 
 Live site: https://thetarunshekhawat.github.io/udaipur-nye-stays/
 
 ## What it does
 
 - Grid of listings with swipeable photo cards, ratings, badges, total and per-person prices.
-- Two lists (NYE stays, Pool villas) plus an "All stays" view that shows each place once.
-- Quick filters (free cancellation, guest favourite, pool, 3+ bedrooms, rated 4.8+, near City Palace,
+- Switch cities in the header; Jaipur has a pool list, while Udaipur has two lists (NYE stays, Pool villas) plus an "All stays" view that shows each place once.
+- Quick filters (free cancellation, guest favourite, pool, 3+ bedrooms, rated 4.8+, near City Palace (within 5 km in Udaipur or 10 km in Jaipur),
   quick commerce), a filters panel (price per person, bedrooms, delivery apps) and sorting.
 - Map view: price pins for every listing, dark stores for Blinkit, Zepto and Instamart with 3 km rings,
   and landmarks. Side by side on desktop, "Show map" button on phones.
@@ -28,7 +28,7 @@ approximate location to the nearest dark store of each app.
 - Borderline: 3–5 km
 - Unlikely: over 5 km
 
-Dark-store locations come from quickcommercemap.com (Udaipur: Blinkit 8, Zepto 4, Instamart 3).
+Dark-store locations come from quickcommercemap.com (Udaipur: Blinkit 8, Zepto 4, Instamart 3; Jaipur: Blinkit 46, Zepto 28, Instamart 16).
 The apps' own location checks block automated access, so they were not queried directly.
 Airbnb listing locations are approximate (blurred by a few hundred metres), so check the app with the
 exact address before relying on it, especially late on 31 Dec.
@@ -51,6 +51,20 @@ Matching: each sheet row is matched to the Airbnb search result with the same na
 3-night price for our dates (81 of 86). The other 5 are matched by photo overlap with the listing page.
 All 86 matched. Two places (The Rainbow Villa, Mountain Villa Udaipur) are in both sheets.
 
+For Jaipur, the JSON supplies Airbnb IDs, search prices, ratings, coordinates and distances; the photo sheet supplies the full gallery. No search matching is required. Rebuild independently with:
+
+```bash
+python3 -I scripts/extract.py --city=jaipur
+python3 -I scripts/enrich.py --city=jaipur
+python3 -I scripts/darkstores.py --city=jaipur
+python3 -I scripts/delivery.py --city=jaipur
+python3 -I scripts/build_data.py --city=jaipur
+```
+
+Five Jaipur listings are over 85 km from City Palace; all remain on the map, which initially focuses on the Jaipur area when local results are present. The 10 km Jaipur City Palace filter finds seven stays.
+
+Jaipur's source files are `data/jaipur_pool.json` and `data/jaipur_pool_villas_photos.xlsx`. Its generated output is `site/data/listings_jaipur.json`; the Udaipur file is independent. Jaipur links start `#/jaipur/`, while existing Udaipur links keep their original format. Shortlists are saved in the browser and shared separately for each city. Hash fragments are not sent to social preview crawlers, so link previews use the generic page metadata even though opening a link selects its city.
+
 Fetched pages are cached in `data/cache/` (not committed).
 
 ## Run locally
@@ -67,6 +81,8 @@ No build step: `site/` is plain HTML, CSS and JavaScript with Leaflet and OpenSt
 Pushing to `main` runs `.github/workflows/pages.yml`, which publishes `site/` to GitHub Pages.
 
 ## Changelog
+
+- 2026-12-01: Added the Jaipur pool shortlist, city switcher and city-specific share links, detail data, landmarks and quick-commerce estimates. Existing Udaipur data and links are preserved.
 
 - 2026-11-26: Mobile pass. Native swipe (scroll-snap) photo carousels on cards; full-width swipeable photo
   strip with back/share/save buttons and a photo counter on listing pages; price breakdown section and a

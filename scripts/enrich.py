@@ -8,14 +8,16 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from airbnb import BASE, fetch, parse_listing, photo_key  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-base = json.loads((ROOT / "data" / "listings_base.json").read_text())
-matches = json.loads((ROOT / "data" / "matches.json").read_text())
-index = json.loads((ROOT / "data" / "search_index.json").read_text())
+jaipur = "--city=jaipur" in sys.argv
+suffix = "_jaipur" if jaipur else ""
+base = json.loads((ROOT / "data" / f"listings_base{suffix}.json").read_text())
+matches = {} if jaipur else json.loads((ROOT / "data" / "matches.json").read_text())
+index = {} if jaipur else json.loads((ROOT / "data" / "search_index.json").read_text())
 
 out = []
 for l in base:
     m = matches.get(l["id"]) or {}
-    aid = m.get("airbnbId")
+    aid = l.get("airbnbId") if jaipur else m.get("airbnbId")
     rec = dict(l)
     rec["matchMethod"] = m.get("method")
     if aid:
@@ -33,19 +35,21 @@ for l in base:
             rec["photoLabels"] = [label.get(photo_key(u)) for u in l["photos"]]
             sheet_lat, sheet_lng = l["lat"], l["lng"]
             rec.update(det)
-            if not det.get("lat") and sheet_lat:
+            if (jaipur or not det.get("lat")) and sheet_lat:
                 rec["lat"], rec["lng"] = sheet_lat, sheet_lng
-            rec["geoSource"] = "airbnb" if det.get("lat") else rec.get("geoSource")
+            rec["geoSource"] = "search" if jaipur else "airbnb" if det.get("lat") else rec.get("geoSource")
             # fill rating gaps (pool sheet has none)
-            if rec.get("rating") is None and det.get("airbnbRating"):
+            if not jaipur and rec.get("rating") is None and det.get("airbnbRating"):
                 rec["rating"], rec["reviews"] = det["airbnbRating"], det.get("airbnbReviews")
         s = index.get(aid)
         if s:
             rec["liveSearchPrice"] = s.get("price")
             rec["liveSearchPriceLabel"] = s.get("priceLabel")
+    if aid and not det:
+        print(f"enrichment failed: {aid}", file=sys.stderr)
     out.append(rec)
 
-(ROOT / "data" / "listings_enriched.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+(ROOT / "data" / f"listings_enriched{suffix}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 have = lambda k: sum(1 for r in out if r.get(k))
 print(f"{len(out)} listings | url {have('airbnbUrl')} | coords {have('lat')} | desc {have('description')} | "
       f"amenities {have('amenityGroups')} | host {sum(1 for r in out if (r.get('host') or {}).get('name'))} | "

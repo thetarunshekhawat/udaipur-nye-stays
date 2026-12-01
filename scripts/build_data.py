@@ -5,8 +5,10 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-src = json.loads((ROOT / "data" / "listings_enriched.json").read_text())
-stores = json.loads((ROOT / "data" / "darkstores.json").read_text())
+jaipur = "--city=jaipur" in sys.argv
+suffix = "_jaipur" if jaipur else ""
+src = json.loads((ROOT / "data" / f"listings_enriched{suffix}.json").read_text())
+stores = json.loads((ROOT / "data" / f"darkstores{suffix}.json").read_text())
 
 TRIP = {"checkIn": "2026-12-29", "checkOut": "2027-01-01", "nights": 3, "guests": 6,
         "city": "Udaipur", "pricesCheckedOn": "2026-11-26"}
@@ -19,6 +21,17 @@ LANDMARKS = [
     {"name": "Udaipur City railway station", "lat": 24.5719, "lng": 73.7166},
     {"name": "Maharana Pratap Airport", "lat": 24.6177, "lng": 73.8961},
 ]
+
+if jaipur:
+    TRIP = {**TRIP, "city": "Jaipur", "pricesCheckedOn": "2026-12-01"}
+    LANDMARKS = [
+        {"name": "City Palace", "lat": 26.9258, "lng": 75.8237},
+        {"name": "Hawa Mahal", "lat": 26.9239, "lng": 75.8267},
+        {"name": "Amer Fort", "lat": 26.9855, "lng": 75.8513},
+        {"name": "Jal Mahal", "lat": 26.9535, "lng": 75.8467},
+        {"name": "Jantar Mantar", "lat": 26.9247, "lng": 75.8246},
+        {"name": "Jaipur International Airport", "lat": 26.8242, "lng": 75.8122},
+    ]
 
 
 def clean_name(s):
@@ -84,7 +97,9 @@ for l in src:
 import math
 cp = LANDMARKS[0]
 for i in out:
-    if i["lat"] is not None:
+    if jaipur:
+        i["kmCityPalace"] = i["kmFromCityPalace"]
+    elif i["lat"] is not None:
         p1, p2 = math.radians(cp["lat"]), math.radians(i["lat"])
         dl = math.radians(i["lng"] - cp["lng"])
         h = math.sin((p2 - p1) / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
@@ -96,6 +111,6 @@ payload = {"trip": TRIP, "landmarks": LANDMARKS,
            "stores": [{"app": s["platform"], "name": s["name"], "lat": s["lat"], "lng": s["lng"],
                        "area": (s.get("props") or {}).get("area")} for s in stores],
            "listings": out}
-p = site_data / "listings.json"
+p = site_data / f"listings{suffix}.json"
 p.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")))
 print(f"wrote {p} ({p.stat().st_size // 1024} KB, {len(out)} listings)", file=sys.stderr)

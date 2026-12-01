@@ -29,12 +29,14 @@
         <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M16 3 3 14h4v14h7v-8h4v8h7V14h4L16 3Z" fill="currentColor"/><path d="M25 3l1 2.2 2.2 1-2.2 1L25 9.4l-1-2.2-2.2-1 2.2-1L25 3Z" fill="currentColor"/></svg>
         <span>nye<b>stays</b></span>
       </a>
-      <button class="searchpill" id="searchpill" type="button" aria-label="Trip details">
-        <span class="sp-seg"><strong>Udaipur</strong></span>
+      <div class="searchpill">
+        <label class="city-select-label"><span class="sr-only">Choose city</span><select id="cityselect" aria-label="Choose city"><option value="udaipur">Udaipur</option><option value="jaipur">Jaipur</option></select></label>
+        <button class="trip-details" id="searchpill" type="button" aria-label="Trip details">
         <span class="sp-seg">29 Dec – 1 Jan</span>
         <span class="sp-seg muted">6 guests</span>
         <span class="sp-go" aria-hidden="true"><svg viewBox="0 0 32 32" width="12" height="12"><path d="M13 24a11 11 0 1 1 0-22 11 11 0 0 1 0 22Zm0-3a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm8.5-.8 7.9 7.9-2.1 2.1-7.9-7.9 2.1-2.1Z" fill="currentColor"/></svg></span>
-      </button>
+        </button>
+      </div>
       <a class="savedbtn" href="#/saved" id="savedbtn">
         <svg viewBox="0 0 32 32" width="16" height="16" aria-hidden="true"><path d="M16 28c7-4.7 14-10 14-17 0-3.9-3.1-7-7-7-2.8 0-5.2 1.7-7 4-1.8-2.3-4.2-4-7-4-3.9 0-7 3.1-7 7 0 7 7 12.3 14 17Z" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
         <span>Shortlist</span><span class="count" id="savedcount">0</span>
@@ -46,7 +48,7 @@
 
   <footer class="foot">
     <p>A trip shortlist made for friends. Not affiliated with Airbnb. Photos and listing details come from each listing's public Airbnb page.
-      Prices are for 29 Dec 2026 – 1 Jan 2027, 6 guests, before taxes, checked on 26 Nov 2026, and can change. Use "Check on Airbnb" for the live price.
+      <span id="price-disclaimer">Prices are for 29 Dec 2026 – 1 Jan 2027, 6 guests, before taxes, checked on 26 Nov 2026, and can change. Use "Check on Airbnb" for the live price.</span>
       Quick-commerce coverage is an estimate from distance to the nearest dark store (store locations: quickcommercemap.com).</p>
   </footer>
 

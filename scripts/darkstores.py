@@ -22,10 +22,12 @@ def unwrap(v):
     return v
 
 
+city = "jaipur" if "--city=jaipur" in sys.argv else "udaipur"
+suffix = "_jaipur" if city == "jaipur" else ""
 stores = {}
 for slug in ["blinkit", "zepto", "swiggy-instamart"]:
     page = subprocess.run(["curl", "-sL", "--compressed", "-A", UA,
-                           f"https://quickcommercemap.com/platforms/{slug}/udaipur"],
+                           f"https://quickcommercemap.com/platforms/{slug}/{city}"],
                           capture_output=True, text=True).stdout
     for m in re.finditer(r'props="([^"]*stores[^"]*)"', page):
         props = unwrap(json.loads(H.unescape(m.group(1))))
@@ -38,7 +40,7 @@ for slug in ["blinkit", "zepto", "swiggy-instamart"]:
                                      "area": p.get("locality") or p.get("area") or p.get("neighbourhood"),
                                      "lng": c[0], "lat": c[1], "props": p}
 out = list(stores.values())
-(ROOT / "data" / "darkstores.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+(ROOT / "data" / f"darkstores{suffix}.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
 from collections import Counter
 print(Counter(s["platform"] for s in out), file=sys.stderr)
 for s in out:
