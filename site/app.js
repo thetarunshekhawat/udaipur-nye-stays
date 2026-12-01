@@ -59,9 +59,9 @@
   const STATUS_TXT = { likely: "Likely delivers", borderline: "Borderline", unlikely: "Unlikely" };
 
   // ---------- state ----------
-  let DATA, BY_ID = {}, city = "udaipur";
+  let DATA, BY_ID = {}, city = null;
   const datasets = {};
-  const cityHash = (path = "") => city === "jaipur" ? `#/jaipur/${path}` : `#/${path}`;
+  const cityHash = (path = "") => `#/${city}/${path}`;
   const store = {
     get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
@@ -501,13 +501,13 @@
     };
     const goBack = (e) => { if (history.length > 1 && cameFromHome) { e.preventDefault(); history.back(); } };
     $("#lpback").onclick = goBack; $("#mback").onclick = goBack;
-    $("#mshare").onclick = () => shareLink(location.href, l.name);
+    $("#mshare").onclick = () => shareLink(`${location.origin}${location.pathname}${cityHash(`l/${id}`)}`, l.name);
     const mt = $("#mtrack"), mc = $("#mcount");
     mt.addEventListener("scroll", () => { mc.textContent = `${Math.round(mt.scrollLeft / Math.max(1, mt.clientWidth)) + 1} / ${p.length}`; }, { passive: true });
     $$("img", mt).forEach((im) => im.onclick = () => openGallery(l, +im.dataset.i));
     $$("[data-photo]").forEach((b) => b.onclick = () => openGallery(l, +b.dataset.photo));
     $("#showall").onclick = () => openGallery(l, null);
-    $("#lpshare").onclick = () => shareLink(location.href, l.name);
+    $("#lpshare").onclick = () => shareLink(`${location.origin}${location.pathname}${cityHash(`l/${id}`)}`, l.name);
     const md = $("#moredesc"); if (md) md.onclick = () => modal("About this place", `<div style="white-space:pre-line">${esc(l.description)}</div>`);
     const aa = $("#allamen"); if (aa) aa.onclick = () => modal("What this place offers",
       l.amenityGroups.map((g) => `<div class="amen-group"><h3>${esc(g.title || "")}</h3>${g.items.map((a) => `<div>${amenIcon(a)}<span>${esc(a)}</span></div>`).join("")}</div>`).join("")
@@ -617,12 +617,23 @@
     closeModal();
     $$(".gallery, .lightbox").forEach((e) => e.remove()); document.body.style.overflow = "";
     let h = location.hash.replace(/^#\/?/, "");
-    const requestedCity = h === "jaipur" || h.startsWith("jaipur/") ? "jaipur" : "udaipur";
-    if (requestedCity === "jaipur") h = h.slice(6).replace(/^\//, "");
+    const parts = h.split("/");
+    let requestedCity;
+    if (parts[0] === "jaipur" || parts[0] === "udaipur") {
+      requestedCity = parts.shift();
+      h = parts.join("/");
+    } else if ((parts[0] === "l" || parts[0] === "saved") && parts[1]) {
+      // Old unprefixed shared links identify their city through listing IDs.
+      const firstId = decodeURIComponent(parts[1]).split(",")[0];
+      requestedCity = firstId.startsWith("jaipur-") ? "jaipur" : "udaipur";
+    } else {
+      const savedCity = store.get("udr_city", "jaipur");
+      requestedCity = savedCity === "udaipur" ? "udaipur" : "jaipur";
+    }
     if (!datasets[requestedCity]) {
       const requestedHash = location.hash;
       app().innerHTML = '<div class="empty">Loading stays…</div>';
-      fetch(`data/listings_${requestedCity}.json`).then((r) => { if (!r.ok) throw new Error("Could not load listings"); return r.json(); }).then((d) => {
+      fetch(requestedCity === "udaipur" ? "data/listings.json" : "data/listings_jaipur.json").then((r) => { if (!r.ok) throw new Error("Could not load listings"); return r.json(); }).then((d) => {
         datasets[requestedCity] = d;
         if (location.hash === requestedHash) route();
       }).catch((err) => { app().innerHTML = `<div class="empty"><h2>Couldn't load the listings</h2><p>${esc(err.message)}</p></div>`; });
@@ -658,11 +669,11 @@
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#modal")) closeModal(); });
 
   // ---------- boot ----------
-  fetch("data/listings.json").then((r) => r.json()).then((d) => {
-    datasets.udaipur = d;
-    updateSavedCount();
-    $("#searchpill").onclick = tripInfo;
-    $("#cityselect").onchange = (e) => { location.hash = e.target.value === "jaipur" ? "#/jaipur/" : "#/"; };
-    route();
-  }).catch((err) => { app().innerHTML = `<div class="empty"><h2>Couldn't load the listings</h2><p>${esc(err.message)}</p></div>`; });
+  $("#searchpill").onclick = tripInfo;
+  $("#cityselect").onchange = (e) => {
+    const chosen = e.target.value;
+    store.set("udr_city", chosen);
+    location.hash = `#/${chosen}/`;
+  };
+  route();
 })();

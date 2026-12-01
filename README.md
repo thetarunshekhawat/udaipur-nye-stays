@@ -1,4 +1,4 @@
-# Udaipur & Jaipur NYE stays
+# Jaipur & Udaipur NYE stays
 
 An Airbnb-style site for browsing the group's shortlists of 86 Udaipur stays and 58 Jaipur pool homes for
 **29 Dec 2026 – 1 Jan 2027, 6 guests**: 40 NYE homes and 46 pool villas in Udaipur, and 58 pool homes in Jaipur.
@@ -8,7 +8,7 @@ Live site: https://thetarunshekhawat.github.io/udaipur-nye-stays/
 ## What it does
 
 - Grid of listings with swipeable photo cards, ratings, badges, total and per-person prices.
-- Switch cities in the header; Jaipur has a pool list, while Udaipur has two lists (NYE stays, Pool villas) plus an "All stays" view that shows each place once.
+- Jaipur is the default for a fresh visit. Switch cities in the header; your last chosen city is remembered in that browser. Jaipur has a pool list, while Udaipur has two lists (NYE stays, Pool villas) plus an "All stays" view that shows each place once.
 - Quick filters (free cancellation, guest favourite, pool, 3+ bedrooms, rated 4.8+, near City Palace (within 5 km in Udaipur or 10 km in Jaipur),
   quick commerce), a filters panel (price per person, bedrooms, delivery apps) and sorting.
 - Map view: price pins for every listing, dark stores for Blinkit, Zepto and Instamart with 3 km rings,
@@ -17,7 +17,7 @@ Live site: https://thetarunshekhawat.github.io/udaipur-nye-stays/
   sleeping arrangements, amenities, category ratings, location map, house rules, and a booking card
   with a "Check on Airbnb" link that opens the real listing with our dates and 6 guests.
 - Shortlist: heart any stay (saved in that browser), then "Share my shortlist" makes a link like
-  `#/saved/nye-3,pool-10` that friends can open and add to their own shortlist.
+  `#/udaipur/saved/nye-3,pool-10` that friends can open and add to their own shortlist.
 
 ## Quick-commerce coverage
 
@@ -63,7 +63,7 @@ python3 -I scripts/build_data.py --city=jaipur
 
 Five Jaipur listings are over 85 km from City Palace; all remain on the map, which initially focuses on the Jaipur area when local results are present. The 10 km Jaipur City Palace filter finds seven stays.
 
-Jaipur's source files are `data/jaipur_pool.json` and `data/jaipur_pool_villas_photos.xlsx`. Its generated output is `site/data/listings_jaipur.json`; the Udaipur file is independent. Jaipur links start `#/jaipur/`, while existing Udaipur links keep their original format. Shortlists are saved in the browser and shared separately for each city. Hash fragments are not sent to social preview crawlers, so link previews use the generic page metadata even though opening a link selects its city.
+Jaipur's source files are `data/jaipur_pool.json` and `data/jaipur_pool_villas_photos.xlsx`. Its generated output is `site/data/listings_jaipur.json`; the Udaipur file is independent. Jaipur links start `#/jaipur/` and new Udaipur links start `#/udaipur/`. Existing Udaipur links such as `#/l/nye-3` and `#/saved/nye-3,pool-10` still open Udaipur. A bare URL or `#/` opens the last chosen city, or Jaipur on a fresh visit. Shortlists are saved in the browser and shared separately for each city. Hash fragments are not sent to social preview crawlers, so link previews use the generic page metadata even though opening a link selects its city.
 
 Fetched pages are cached in `data/cache/` (not committed).
 
@@ -81,6 +81,8 @@ No build step: `site/` is plain HTML, CSS and JavaScript with Leaflet and OpenSt
 Pushing to `main` runs `.github/workflows/pages.yml`, which publishes `site/` to GitHub Pages.
 
 ## Changelog
+
+- 2026-12-01: Made Jaipur the fresh-visit default, remembered the selected city, and added explicit Udaipur links while preserving old shared links.
 
 - 2026-12-01: Added the Jaipur pool shortlist, city switcher and city-specific share links, detail data, landmarks and quick-commerce estimates. Existing Udaipur data and links are preserved.
 
